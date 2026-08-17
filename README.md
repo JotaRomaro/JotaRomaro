@@ -35,10 +35,10 @@ Junior Front-End Developer | Systems Analysis and Development Student
 
 ## GitHub Stats
 [![Gmail Badge](https://img.shields.io/badge/jotaromaro0@gmail.com-006bed?style=flat-square&logo=Gmail&logoColor=white&link=mailto:jotaromaro0@gmail.com)](mailto:jotaromaro0@gmail.com)
-[![GitHub](https://img.shields.io/github/followers/iuricode?label=follow&style=social)]([https://github.com/jotaromaro0-art/jotaromaro0-art])
+[![GitHub](https://img.shields.io/github/followers/iuricode?label=follow&style=social)]([https://github.com/JotaRomaro/JotaRomaro])
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JotaRomaro-art&theme=dark&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JotaRomaro&theme=dark&hide_border=true" />
 </div>
 
 ## What I'm Learning
