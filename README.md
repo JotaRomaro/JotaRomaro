@@ -38,7 +38,7 @@ Junior Front-End Developer | Systems Analysis and Development Student
 [![GitHub](https://img.shields.io/github/followers/iuricode?label=follow&style=social)]([https://github.com/jotaromaro0-art/jotaromaro0-art])
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jotaromaro0-art&theme=dark&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JotaRomaro-art&theme=dark&hide_border=true" />
 </div>
 
 ## What I'm Learning
