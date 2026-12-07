@@ -32,7 +32,12 @@ Junior Front-End Developer | Systems Analysis and Development Student
 - 📚 Deep diving into **Java** and **Back-End**
 - 🌐 Exploring **Database Design** and **Computer Networks**
 - 🚀 Preparing to become a **Full Stack Developer**
+  
+## Featured Projects
 
+- **[ProjetoRPG](https://github.com/joaonascimento161-lang/ProjetoRPG)** · Java, Swing
+  A desktop RPG with turn-based combat, playable classes, inventory, and local save/load. The project README includes a combat screenshot and setup instructions.
+  
 ## GitHub Stats
 [![Gmail Badge](https://img.shields.io/badge/jotaromaro0@gmail.com-006bed?style=flat-square&logo=Gmail&logoColor=white&link=mailto:jotaromaro0@gmail.com)](mailto:jotaromaro0@gmail.com)
 [![GitHub](https://img.shields.io/github/followers/iuricode?label=follow&style=social)]([https://github.com/JotaRomaro/JotaRomaro])
